@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ElderGuard • Home monitor</title><link rel="stylesheet" href="style.css">
+<header><strong>✚ &nbsp; ElderGuard</strong><span id="mail">Connecting…</span></header>
+<main><small>HOME MONITOR &nbsp; / &nbsp; 01</small><h1>Activity monitor</h1>
+<p>Research prototype · Keep this tab visible. Does not contact emergency services.</p>
+<div class="grid"><section><div class="screen">
+<canvas width="800" height="450"></canvas><video hidden muted playsinline></video>
+<span id="label">Preview · simulated pose</span></div>
+<div class="buttons"><button id="camera">Start camera</button><button id="demo">Simulate fall</button><button id="file">Open video</button><input hidden type="file" accept="video/*"><button id="stop">Stop</button></div></section>
+<section class="side"><small>DETECTION</small><h2 id="state" aria-live="polite">Standby</h2><p id="hint">Start the camera with one person in view, or try a simulated fall.</p>
+<hr><div class="row">Torso tilt <b id="tilt">—</b></div><div class="row">Check-in timer <b>10 seconds</b></div><hr>
+<label><input type="checkbox" id="voice" checked> Spoken check-in</label>
+<button id="sos">SOS · Request help</button><p>Manual SOS always logs a real alert. Email requires setup.</p></section></div>
+<section class="log"><div class="row"><h2>Caregiver log</h2><button id="export">Export CSV</button></div><div id="events"></div></section>
+</main><dialog><small id="origin"></small><h1>Are you okay?</h1><p>An alert will be logged in <b id="count"></b> seconds.</p><button id="safe">I'm safe</button> <button id="help">Request help now</button></dialog>
+<script type="module" src="app.mjs"></script></html>

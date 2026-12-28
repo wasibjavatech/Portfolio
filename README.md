@@ -1,6 +1,10 @@
 # Wasib Khan’s portfolio
 
-Open [index.html](index.html) locally or serve this directory with `python -m http.server 8000` and visit http://localhost:8000. No build step or environment variables are required.
+Open [index.html](index.html) directly to view the portfolio. Avoid serving the whole directory because it may contain local incident records.
+
+## Featured project
+
+[ElderGuard](ElderGuard/) is a separate local fall detection prototype. Follow its setup instructions to try a camera-free simulation. The static portfolio does not run the Python server.
 
 ## Request flow and authentication
 

@@ -1,0 +1,8 @@
+vendor/*
+!vendor/LICENSE.txt
+*.sqlite3*
+*.csv
+.env*
+__pycache__/
+*.mp4
+*.webm
