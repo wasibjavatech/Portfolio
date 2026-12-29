@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IPO Tracker · Listing desk</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+<header><strong><span>▥</span> IPO Tracker</strong><small>LOCAL DEMO · FICTIONAL DATA</small></header>
+<main>
+  <div class="row">
+    <div><h1>IPO calendar</h1><p>Track issue windows and listing dates in Indian Standard Time.</p></div>
+    <button id="add">＋ Add IPO</button>
+  </div>
+  <div class="row filters">
+    <input id="search" type="search" placeholder="Search companies" aria-label="Search companies">
+    <nav aria-label="Filter by status"></nav>
+  </div>
+  <p id="message" role="status"></p>
+  <section aria-label="IPO listings"></section>
+  <p>Lot cost uses the upper end of the price band. All amounts are in INR.</p>
+</main>
+<dialog>
+  <form>
+    <h2>Add IPO</h2>
+    <label>Company<input name="company" required maxlength="70"></label>
+    <div class="fields">
+      <label>Opening date<input name="opens" type="date" required></label>
+      <label>Closing date<input name="closes" type="date" required></label>
+      <label>Listing date<input name="lists" type="date" required></label>
+      <label>Shares per lot<input name="lot" type="number" min="1" max="1000000" required></label>
+      <label>Low price (₹)<input name="low" type="number" min="1" max="1000000" required></label>
+      <label>High price (₹)<input name="high" type="number" min="1" max="1000000" required></label>
+    </div>
+    <p role="alert"></p>
+    <div class="row"><button class="plain" type="button">Cancel</button><button>Save IPO</button></div>
+  </form>
+</dialog>
+<template>
+  <article>
+    <div class="row"><h2></h2><b></b></div>
+    <dl></dl>
+    <div class="row"><button class="plain">Edit</button><button class="plain remove">Delete</button></div>
+  </article>
+</template>
+</html>

@@ -1,0 +1,44 @@
+* {box-sizing:border-box}
+body {margin:0; background:#f4f6f9; color:#172641; font:15px/1.5 system-ui,sans-serif}
+header,.row,nav {display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap}
+header {background:#13233f; color:white; padding:20px max(5%, (100% - 1040px)/2)}
+strong {font-size:20px}
+span {color:#76ead2; margin-right:8px}
+small {font-size:11px; letter-spacing:1.3px; color:#bce3e6}
+main {width:min(1040px,90%); margin:44px auto}
+h1,h2,p,dd {margin:0}
+h1 {font-size:clamp(32px,5vw,44px); letter-spacing:-1.6px}
+h2 {font-size:21px; overflow-wrap:anywhere}
+p,dt {color:#55647b; font-size:14px}
+button,input {font:inherit; border-radius:8px; border:1px solid #d6dfea; padding:10px 14px; background:white; color:inherit}
+button {cursor:pointer; font-weight:600; font-size:14px}
+#add,form button:last-child {background:#106959; border-color:#106959; color:white}
+button:hover {box-shadow:0 0 0 2px #86b5ad}
+.filters {margin:30px 0 20px}
+nav {gap:5px}
+nav button,.plain {border:0; background:transparent; padding:8px 10px}
+[aria-pressed=true] {background:#203657; color:white}
+section,.fields {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin-bottom:20px}
+article,dialog {padding:24px; border-radius:15px; background:white; color:inherit; border:1px solid #dae2ed}
+article {border-top:4px solid #268775}
+b {font-size:12px; padding:4px 11px; border-radius:24px; background:#eef1f5}
+.Open {background:#cff5e7; color:#075e47}
+.Upcoming {background:#e1ecff; color:#204da2}
+.Closed {background:#fff0cf; color:#774401}
+dl {display:grid; grid-template-columns:auto 1fr; gap:12px; padding:16px 0; border-block:1px solid #edf0f6}
+dd {text-align:right; font-weight:500}
+.remove,form p {color:#a32b42}
+dialog {width:min(520px,95%)}
+dialog::backdrop {background:#10233d99}
+label {display:block; font-size:14px; margin-top:12px}
+label input {display:block; width:100%; margin-top:4px}
+.fields {gap:0 12px}
+form p {margin-bottom:12px}
+@media(max-width:780px) {
+  section {grid-template-columns:1fr}
+  nav {gap:1px}
+  nav button {font-size:12px; padding:8px 6px}
+  article,dialog {padding:16px}
+  dd {font-size:13px}
+  #search {width:100%}
+}

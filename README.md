@@ -2,7 +2,9 @@
 
 Open [index.html](index.html) directly to view the portfolio. Avoid serving the whole directory because it may contain local incident records.
 
-## Featured project
+## Featured projects
+
+[IPO Tracker](IPO-Tracker/) is a local Java app for managing fictional IPOs. Run the date tests and try adding a listing from the dashboard.
 
 [ElderGuard](ElderGuard/) is a separate local fall detection prototype. Follow its setup instructions to try a camera-free simulation. The static portfolio does not run the Python server.
 
